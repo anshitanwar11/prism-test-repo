@@ -1,1 +1,2 @@
-let x = getTotal(items);
+let cartTotal = getTotal(items);
+let unusedValue = 10;
