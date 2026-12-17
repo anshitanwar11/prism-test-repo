@@ -1,1 +1,1 @@
-Welcom to QuickCart
+Welcome to QuickCart
